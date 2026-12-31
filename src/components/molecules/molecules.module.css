@@ -1,0 +1,18 @@
+.card { min-width: 0; display: flex; flex-direction: column; }
+.imageWrap { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--color-mist); border-radius: var(--radius-arch) var(--radius-arch) var(--radius-s) var(--radius-s); margin-bottom: var(--space-4); }
+.card:hover .imageWrap > :first-child { transform: scale(1.08); }
+.like { position: absolute; right: var(--space-3); bottom: var(--space-3); width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-white); color: var(--color-ink); display: grid; place-items: center; cursor: pointer; }
+.like svg { width: 20px; }
+.liked svg { fill: var(--color-rose); stroke: var(--color-rose); }
+.brand { margin: 0; font-size: var(--text-s); color: var(--color-muted); }
+.card h3 { margin: var(--space-1) 0; font: 500 var(--text-l)/1.15 var(--font-serif); }
+.meta { margin: 0 0 var(--space-3); font-size: var(--text-s); line-height: 1.5; color: var(--color-muted); }
+.buy { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); padding-top: var(--space-3); border-top: 1px solid var(--color-line); }
+.price { margin: 0; font-weight: 600; white-space: nowrap; }
+.line { display: grid; grid-template-columns: 72px 1fr auto; gap: var(--space-3); padding: var(--space-4) 0; border-bottom: 1px solid var(--color-line); }
+.thumb { position: relative; height: 90px; overflow: hidden; background: var(--color-mist); border-radius: var(--radius-s); }
+.thumb small { display: none; }
+.stepper { display: flex; align-items: center; gap: var(--space-3); }
+.stepper button { width: 32px; height: 32px; border: 1px solid var(--color-line); border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.lineEnd { display: flex; flex-direction: column; align-items: flex-end; justify-content: space-between; font-size: var(--text-s); }
+.lineEnd button { border: 0; background: none; padding: var(--space-2) 0; color: var(--color-muted); text-decoration: underline; cursor: pointer; }
